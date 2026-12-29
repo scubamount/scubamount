@@ -8,7 +8,7 @@ When a coding agent tells me it fixed a bug, I want to see **the same test fail 
 
 ## What I check before trusting an agent
 
-**What did the model see?** We pointed Claude Code at a local test server. [Scuba Filter](https://github.com/scubamount/scuba-filter) 0.1.1 hid our fake key in 9 of 13 tests. Attachments and failed commands still exposed it. [Here’s what reached the server](https://github.com/scubamount/scuba-filter/blob/dffe4507ece5aa6cf20982aab14525e5879b3344/README.md#what-claude-reads).
+**What did the model see?** We pointed Claude Code at a local test server. With the module active, [Scuba Filter](https://github.com/scubamount/scuba-filter) 0.1.3 kept our fake GitHub token out of the requests and saved conversations in all 13 tests. Split or encoded keys can still get through. [See what we tested](https://github.com/scubamount/scuba-filter/blob/43cede617e1ef8415b07eda239cc23a1b0c5f5e6/README.md#what-claude-reads).
 
 **What did it leave for me to review?** We asked LFM3-1.7B whether 200 claims followed from their sources. It got 62 wrong. We set [Scuba Decide](https://github.com/scubamount/scuba-decide#models) cutoffs on 300 separate examples. On the same 200 claims, it returned 136 answers, 8 wrong, and left 64 for review.
 
