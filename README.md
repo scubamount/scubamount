@@ -1,7 +1,5 @@
 <a href="https://scubalabs.pages.dev/"><img src="docs/header.png" width="1280" alt="Scuba Labs. The lab mark opens into three layers."></a>
 
-We are an AI lab. We build, train and test AI that does one job well.
-
 [Scuba Labs](https://scubalabs.pages.dev/) · [Work with us](https://scubalabs.pages.dev/#contact)
 
 When a coding agent tells me it fixed a bug, I want to see **the same test fail before the fix and pass after it**. That’s the idea behind [Scuba Replay](https://github.com/scubamount/scuba-replay). A reviewer runs Replay to record both results. It checks the reviewer’s name, not their identity.
